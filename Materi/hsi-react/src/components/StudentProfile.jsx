@@ -1,7 +1,7 @@
-import ProfileImage from "./ProfileImage";
-import SkillsBadge from "./SkillsBadge";
-import StatusBadge from "./StatusBadge";
-import StudentInformation from "./StudentInformation";
+import ProfileImage from './Profileimage';
+import SkillsBadge from './SkillsBadge';
+import StatusBadge from './StatusBadge';
+import StudentInformation from './StudentInformation';
 
 function StudentProfile({ name, grade, role, skills, avatar, isActive }) {
   return (
