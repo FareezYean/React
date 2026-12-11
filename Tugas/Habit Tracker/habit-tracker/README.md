@@ -1,4 +1,4 @@
-# DESIGN — Weekly Habit Tracker
+# DESIGN — HabitFlow
 
 ## Masalah dan pengguna
 - Masalah yang ingin saya selesaikan: Target harian kaku sering membuat orang berhenti saat terlewat satu hari; target mingguan membantu mengukur konsistensi secara fleksibel.
