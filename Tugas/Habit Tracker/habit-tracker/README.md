@@ -53,8 +53,13 @@ Alur utama: Buka `/manage` → tambah kebiasaan dengan target mingguan → cek `
 - Angka ringkasan dan grafik dihitung dari: State `habits` di `App.jsx`.
 
 ## Kriteria selesai
-- [ ] Pengguna dapat menambah, melihat, mengedit, dan menghapus item.
-- [ ] Perubahan tetap ada setelah refresh.
-- [ ] Search, filter, detail, statistik, dan fitur unik berfungsi.
-- [ ] Loading/error API, input invalid, dan rute tidak valid bisa didemokan.
-- [ ] Tampilan ponsel dan desktop sudah diuji.
+-  Pengguna dapat menambah, melihat, mengedit, dan menghapus item.
+-  Perubahan tetap ada setelah refresh.
+-  Search, filter, detail, statistik, dan fitur unik berfungsi.
+-  Loading/error API, input invalid, dan rute tidak valid bisa didemokan.
+-  Tampilan ponsel dan desktop sudah diuji.
+
+## Link
+-jam.dev : https://jam.dev/c/78c3c96b-1bcd-437c-b273-d3047ea75723
+-github : https://github.com/fareezyean/react
+-website : https://yourhabitapp.vercel.app
