@@ -60,6 +60,6 @@ Alur utama: Buka `/manage` → tambah kebiasaan dengan target mingguan → cek `
 -  Tampilan ponsel dan desktop sudah diuji.
 
 ## Link
--jam.dev : https://jam.dev/c/78c3c96b-1bcd-437c-b273-d3047ea75723
+-jam.dev : https://jam.dev/c/bbb4d73e-83c3-4de3-8645-0361f4ad812b
 -github : https://github.com/fareezyean/react
 -website : https://yourhabitapp.vercel.app
